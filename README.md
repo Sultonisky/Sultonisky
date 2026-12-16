@@ -1,74 +1,70 @@
 # Hello, I'm Mohammad Sultoni
 
-**Full-Stack Developer | UX-First | Laravel • NestJS • SvelteKit • Node.js • Python**
+I'm a **UX-first full-stack developer** from Indonesia. I start by understanding what people need, then choose the simplest solution that makes their work easier - sometimes software, sometimes not.
 
-A student studying Information Systems from Indonesia who builds full-stack web applications with a UX-first mindset - intuitive on the outside, solid on the inside.
+I enjoy taking an idea from early planning to a reliable product, bringing its interface, backend, and data layers together into a clear user experience.
 
-I enjoy crafting clean, responsive interfaces, designing APIs, working with databases, and connecting every layer of a system into a smooth user experience. My base is PHP and Laravel on the backend, with Svelte, Tailwind, and modern JS/TS on the frontend, while exploring the Node.js ecosystem and modern development workflows.
-
-I like understanding how things work end-to-end - from user flow and layout, to API design and database structure - breaking problems apart, and rebuilding them in a simpler, more usable way.
+My core experience is with PHP and Laravel, alongside JavaScript, responsive interfaces, APIs, and relational databases. I'm continuing to grow across the wider full-stack ecosystem.
 
 ---
 
 ## What I Build
 
-* **Full-stack web applications** with clean, responsive UIs
-* **UX-first interfaces** - simple flows, clear layouts, thoughtful details
-* **Backend systems and REST APIs** that power great frontends
-* **Database-driven web applications**
-* **Internal business and management systems**
-* **Automation and developer tools**
-
----
-
-## Featured Projects
-
-* **[Slogy](https://github.com/Sultonisky/Slogy)** - Tamper-proof Laravel activity logger as a Composer package. Every log entry is chained with SHA-256 hashes so edits or deletions are immediately detectable, with artisan commands for verify and cleanup.
-  <br />`Laravel` `PHP` `Composer Package`
-  <br />[![Stars](https://img.shields.io/github/stars/Sultonisky/Slogy?style=flat)](https://github.com/Sultonisky/Slogy/stargazers)
-* **[Scroll](https://github.com/Sultonisky/Scroll)** - Open-source, self-hosted payroll system for remote-first companies. Clean interface to manage employees, run monthly payroll, handle bonuses, and export pay data.
-  <br />`Laravel` `Blade` `MySQL` `CoreUI`
-  <br />[![Stars](https://img.shields.io/github/stars/Sultonisky/Scroll?style=flat)](https://github.com/Sultonisky/Scroll/stargazers)
-
----
-
-## Favorite Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=php,laravel,html,css,js,ts,python,nodejs,nestjs,svelte,tailwind,bootstrap,vite,postgres,mysql,sqlite,prisma,vitest,md,svg,regex" alt="Favorite Stack" />
-</p>
-
-Focused on shipping full-stack apps people actually enjoy using - solid Laravel / PHP and Node.js backends, clean Prisma + Postgres / MySQL data layers, and fast, responsive Svelte + Tailwind frontends on top.
-
----
-
-## Currently Exploring
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vue,pinia,nuxtjs,alpinejs,sass,dart,flutter,fastapi,express,supabase,redis,mongodb,jest,opencv,xml" alt="Currently Exploring" />
-</p>
-
-Digging deeper into Vue + Pinia, Flutter, FastAPI, Redis, Supabase, and design-to-code workflows - Figma to accessible, component-driven UI.
-
----
-
-## Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,figma,git,github,vercel,githubactions,postman,docker,npm,pnpm,powershell,gcp,stackoverflow" alt="Tools" />
-</p>
-
-My day-to-day kit for designing, building, and shipping - VS Code for code, Figma for UX exploration and handoff, Postman + Docker for testing and local parity, and GitHub Actions for CI that keeps UX polish from breaking.
+* **Clear, accessible digital experiences** built around real user needs
+* **Full-stack apps and platforms** with responsive, easy-to-use interfaces
+* **Reliable backend services, REST APIs, and data systems**
+* **Internal tools and automations** that make everyday work easier
+* **The right solution for each need**, even when software isn't the answer
 
 ---
 
 ## How I Build
 
-> **Understand the user → design the experience → build the system → test it → improve it.**
+1. **Listen** - understand what people need.
+2. **Explore** - compare options and choose the simplest solution that works.
+3. **Design** - create a clear, accessible experience around those needs.
+4. **Build and test** - focus on ease of use and reliability.
+5. **Improve** - learn from feedback and keep refining the result.
 
-I care about how software *feels*, not just how it works - clear flows, responsive layouts, and reliable systems behind them.
+I collaborate with AI to explore ideas and support my workflow, while I take ownership of the problem-solving, decisions, and implementation.
 
-I enjoy breaking complex problems into smaller pieces, starting from the user experience, then designing the API and data layer to support it in the simplest, most maintainable way.
+---
+
+## Featured Projects
+
+* **[Scroll](https://github.com/Sultonisky/Scroll)** - A self-hosted payroll platform for remote-first teams, bringing employee records, payroll operations, and recurring administration into one private workspace.
+  <br />`Laravel` `PHP` `JavaScript` `MySQL` `SQLite`
+  <br />[![Stars](https://img.shields.io/github/stars/Sultonisky/Scroll?style=flat)](https://github.com/Sultonisky/Scroll/stargazers)
+* **[Slogy](https://github.com/Sultonisky/Slogy)** - A Laravel activity-logging package with SHA-256 integrity checks and tools to verify log history.
+  <br />`Laravel` `PHP` `Composer` `SQLite`
+  <br />[![Stars](https://img.shields.io/github/stars/Sultonisky/Slogy?style=flat)](https://github.com/Sultonisky/Slogy/stargazers)
+* **[Keep It Out of Git](https://github.com/Sultonisky/keep-it-out-of-git)** - An installable skill pack for AI coding agents that helps keep personal data, secrets, and production dumps out of Git. It pairs four agent skills with sensitive-path checks and Gitleaks CI, while supporting safe fictional demo data.
+  <br />`AI Agent Skills` `Node.js` `Bash` `GitHub Actions` `Gitleaks`
+  <br />[![Stars](https://img.shields.io/github/stars/Sultonisky/keep-it-out-of-git?style=flat)](https://github.com/Sultonisky/keep-it-out-of-git/stargazers)
+
+---
+
+## Stack & Tools
+
+**Languages & Web**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,html,css,js,ts,python,dart,nodejs" alt="Languages and web" />
+</p>
+
+**Frameworks**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=laravel,vue,nuxt,nestjs,svelte,react,nextjs,flutter,tailwind,bootstrap" alt="Frameworks" />
+</p>
+
+**Databases & Data**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,prisma,supabase,redis" alt="Databases and data tools" />
+</p>
+
+**Tools**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=figma,git,github,vercel,netlify,githubactions,docker" alt="Tools" />
+</p>
 
 ---
 
